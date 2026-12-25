@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+results/
+results_prompts/
+results_drivevla/
+results_prompts_drivevla/
+navsim_exp/

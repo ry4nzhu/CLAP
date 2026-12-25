@@ -1,0 +1,23 @@
+{
+  "data_split": "test",
+  "backbone": "recogdrive",
+  "_note": "Final 2-case version for section 5.5: (a) AlpaMayo construction (rb 49570 / 59504, trajreg_pergroup checkpoint), (b) ReCogDrive stop sign (rb 19523).",
+  "cases": [
+    {
+      "rb": "49570",
+      "token": "59504d2ffda35a72",
+      "data_split": "test",
+      "backbone": "alpamayo",
+      "run_dir": "contrastive_learning/clap_alpamayo_v1_manual49570_trajreg_pergroup/20260421-210041/49570",
+      "label": "Construction (traffic cones)",
+      "seed": 0
+    },
+    {
+      "rb": "19523",
+      "token": "fe9e76e6cac35fba",
+      "run_dir": "contrastive_learning/results/included_useful/19523",
+      "label": "Stop sign (waiting)",
+      "seed": 2
+    }
+  ]
+}

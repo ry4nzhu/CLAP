@@ -1,0 +1,12 @@
+{
+  "roadblock_id": "50742",
+  "split": "test",
+  "computed_at": "2026-04-02T13:41:42",
+  "n_tokens": 1,
+  "ade_scores": {
+    "e4b8bdb842ae567e": 1.62483549118042
+  },
+  "token_route": {
+    "e4b8bdb842ae567e": "239"
+  }
+}
